@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.2",
+  "currentRelease": "0.1.3",
   "releases": [
     {
-      "version": "0.1.2",
+      "version": "0.1.3",
       "updateTo": {
-        "version": "0.1.2",
-        "pub_date": "2026-12-10T12:27:21.774Z",
-        "notes": "Automatische Updates.",
-        "name": "Bot in Sky 0.1.2",
-        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.2/Bot-in-Sky-0.1.2-mac-x64.zip"
+        "version": "0.1.3",
+        "pub_date": "2026-12-10T14:10:49.613Z",
+        "notes": "Update spielt sich nachts von selbst ein. Claude-Anmeldung laesst sich abbrechen.",
+        "name": "Bot in Sky 0.1.3",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.3/Bot-in-Sky-0.1.3-mac-x64.zip"
       }
     }
   ]
