@@ -1,4 +1,15 @@
 {
-  "currentRelease": "0.1.0",
-  "releases": []
+  "currentRelease": "0.1.2",
+  "releases": [
+    {
+      "version": "0.1.2",
+      "updateTo": {
+        "version": "0.1.2",
+        "pub_date": "2026-12-10T11:25:01.593Z",
+        "notes": "Automatische Updates.",
+        "name": "Bot in Sky 0.1.2",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.2/Bot-in-Sky-0.1.2-mac-arm64.zip"
+      }
+    }
+  ]
 }
