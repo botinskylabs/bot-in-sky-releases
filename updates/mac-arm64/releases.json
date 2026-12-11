@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.4",
+  "currentRelease": "0.1.9",
   "releases": [
     {
-      "version": "0.1.4",
+      "version": "0.1.9",
       "updateTo": {
-        "version": "0.1.4",
-        "pub_date": "2026-12-10T14:42:35.093Z",
-        "notes": "Newsletter: direkt loeschen, mehrere auswaehlen, naechsten zurueckstellen.",
-        "name": "Bot in Sky 0.1.4",
-        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.4/Bot-in-Sky-0.1.4-mac-arm64.zip"
+        "version": "0.1.9",
+        "pub_date": "2026-12-11T00:26:32.013Z",
+        "notes": "Uebersicht, Tagesplan und Aufgaben freigeben im klaren Stil",
+        "name": "Bot in Sky 0.1.9",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.9/Bot-in-Sky-0.1.9-mac-arm64.zip"
       }
     }
   ]
