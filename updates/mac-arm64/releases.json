@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.9",
+  "currentRelease": "0.1.10",
   "releases": [
     {
-      "version": "0.1.9",
+      "version": "0.1.10",
       "updateTo": {
-        "version": "0.1.9",
-        "pub_date": "2026-12-11T00:26:32.013Z",
-        "notes": "Uebersicht, Tagesplan und Aufgaben freigeben im klaren Stil",
-        "name": "Bot in Sky 0.1.9",
-        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.9/Bot-in-Sky-0.1.9-mac-arm64.zip"
+        "version": "0.1.10",
+        "pub_date": "2026-12-11T03:14:21.998Z",
+        "notes": "Weniger Abfragen an den Server, offene Punkte bleiben sichtbar",
+        "name": "Bot in Sky 0.1.10",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.10/Bot-in-Sky-0.1.10-mac-arm64.zip"
       }
     }
   ]
