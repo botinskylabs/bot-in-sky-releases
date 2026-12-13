@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.12",
+  "currentRelease": "0.1.13",
   "releases": [
     {
-      "version": "0.1.12",
+      "version": "0.1.13",
       "updateTo": {
-        "version": "0.1.12",
-        "pub_date": "2026-12-13T01:16:00.866Z",
-        "notes": "Jeder Brain-Ordner ist jetzt ein eigener Arbeitsbereich mit eigenem Team. Dazu: Brain-Ordner sichtbar unter Technik & System.",
-        "name": "Bot in Sky 0.1.12",
-        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.12/Bot-in-Sky-0.1.12-mac-x64.zip"
+        "version": "0.1.13",
+        "pub_date": "2026-12-13T18:43:22.249Z",
+        "notes": "Mails gehen jetzt auch über iCloud und eigene Adressen raus, ohne Google- oder Microsoft-Postfach.",
+        "name": "Bot in Sky 0.1.13",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.13/Bot-in-Sky-0.1.13-mac-x64.zip"
       }
     }
   ]
