@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.11",
+  "currentRelease": "0.1.12",
   "releases": [
     {
-      "version": "0.1.11",
+      "version": "0.1.12",
       "updateTo": {
-        "version": "0.1.11",
-        "pub_date": "2026-12-11T16:28:22.870Z",
-        "notes": "Ansichten: eigene Seiten mit Videos, Bildern, Texten und Webseiten",
-        "name": "Bot in Sky 0.1.11",
-        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.11/Bot-in-Sky-0.1.11-mac-arm64.zip"
+        "version": "0.1.12",
+        "pub_date": "2026-12-13T00:14:30.320Z",
+        "notes": "Jeder Brain-Ordner ist jetzt ein eigener Arbeitsbereich mit eigenem Team. Dazu: Brain-Ordner sichtbar unter Technik & System.",
+        "name": "Bot in Sky 0.1.12",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.12/Bot-in-Sky-0.1.12-mac-arm64.zip"
       }
     }
   ]
