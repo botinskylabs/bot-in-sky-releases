@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.13",
+  "currentRelease": "0.1.16",
   "releases": [
     {
-      "version": "0.1.13",
+      "version": "0.1.16",
       "updateTo": {
-        "version": "0.1.13",
-        "pub_date": "2026-12-13T18:43:22.249Z",
-        "notes": "Mails gehen jetzt auch über iCloud und eigene Adressen raus, ohne Google- oder Microsoft-Postfach.",
-        "name": "Bot in Sky 0.1.13",
-        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.13/Bot-in-Sky-0.1.13-mac-x64.zip"
+        "version": "0.1.16",
+        "pub_date": "2026-12-22T05:55:12.337Z",
+        "notes": "Instagram: Reels direkt posten, planen und auswerten, neues Titelbild mit Higgsfield. Chat: Eine Nachricht bleibt nicht mehr endlos hängen.",
+        "name": "Bot in Sky 0.1.16",
+        "url": "https://github.com/botinskylabs/bot-in-sky-releases/releases/download/v0.1.16/Bot-in-Sky-0.1.16-mac-x64.zip"
       }
     }
   ]
